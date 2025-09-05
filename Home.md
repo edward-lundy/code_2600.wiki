@@ -5,7 +5,7 @@ Welcome to the code_2600 wiki!
 **Code to supplement CSE 2600 (Introduction to Data Science and Engineering) at UConn.** :contentReference[oaicite:1]{index=1}
 
 ## Quick links
-- [**Notebooks**](#Notebooks) — Index of notebooks and short descriptions.
+- [**Notebooks**](Notebooks) — Index of notebooks and short descriptions.
 - **Getting Started** — How to run the notebooks locally.
 - **Contributing** — How to contribute and run tests.
 - **Maintainers & Contact** — Who to contact with questions.
